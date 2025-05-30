@@ -11,13 +11,14 @@
 **MENTOR**: NEELA SANTOSH
 
 ---
+# DESCRIPTION OF TASK LIKE HOW YOU PERFORMED AND WHAT YOU HAVE DONE AND PASTE PICTURES OF OUTPUT
 
-# Overview
+## Overview
 This project demonstrates how to implement a **Machine Learning classification model** using Python and Scikit-learn to **detect spam emails**. The objective was to preprocess a labeled dataset of SMS messages and train a predictive model capable of classifying messages as either **spam** or **ham (not spam)**. The final model was evaluated for accuracy, precision, recall, and F1-score using standard performance metrics. This task highlights core ML concepts including data cleaning, vectorization, model training, and evaluation.
 
 ---
 
-# Features
+## Features
 - 📂 Loads and processes a CSV dataset of SMS messages
 - 🧹 Cleans and encodes text labels using `LabelEncoder`
 - 🔢 Transforms text to numerical data using `TfidfVectorizer`
@@ -28,7 +29,7 @@ This project demonstrates how to implement a **Machine Learning classification m
 
 ---
 
-# Technologies Used
+## Technologies Used
 - **Python 3**
 - **Jupyter Notebook**
 - **scikit-learn** (for machine learning and evaluation)
@@ -38,7 +39,7 @@ This project demonstrates how to implement a **Machine Learning classification m
 
 ---
 
-# How to Run
+## How to Run
 
 1. Download the dataset from [Kaggle - SMS Spam Collection Dataset](https://www.kaggle.com/datasets/uciml/sms-spam-collection-dataset) or use the provided `spam.csv`.
 2. Open the `.ipynb` file using Jupyter Notebook or Google Colab.
@@ -49,15 +50,15 @@ This project demonstrates how to implement a **Machine Learning classification m
 
 ---
 
-# Objective
+## Objective
 The goal of this task was to demonstrate the process of building a machine learning model for text classification using real-world data. Specifically, we aimed to create a spam detection system that could accurately distinguish between spam and non-spam SMS messages.
 
 ---
 
-# Implementation Process
+## Implementation Process
 We began by loading the dataset using Pandas and inspecting the structure. The dataset contained two columns: label (which indicated whether a message was "ham" or "spam") and message (the text content of the message).
 
-## ✅ Missing Value Check
+### ✅ Missing Value Check
 
     label      0
     message    0
@@ -77,10 +78,10 @@ The model was then trained and used to make predictions on the test set.
 
 ---
 
-# Results
-## ✅ Accuracy Score
+## Results
+### ✅ Accuracy Score
     Accuracy: 0.9856502242152466
-## ✅ Classification Report
+### ✅ Classification Report
                    precision    recall  f1-score   support
 
                0       0.99      0.99      0.99       966
@@ -94,32 +95,32 @@ These metrics show that the model performs exceptionally well, especially for re
 
 ---
 
-# Conclusion
+## Conclusion
 This task demonstrated a complete machine learning pipeline: from loading and preprocessing real-world data, to building a predictive model, to evaluating it using standard performance metrics. The model achieved a very high accuracy of ~98.56%, showing it is highly effective in predicting spam messages.
 
 The exercise provided hands-on experience in working with text classification using Scikit-learn and showcased practical steps used in real-world Natural Language Processing projects.
 
 ---
 
-# 📊 Output
+## 📊 Output
 
 ![Image](https://github.com/user-attachments/assets/0079f53d-93bc-4c2b-8c74-763f7b11d4bd)
 
 ![Image](https://github.com/user-attachments/assets/36e77669-df26-4737-96f2-fa1ce344bd5b)
 
-## ✅ Accuracy Output
+### ✅ Accuracy Output
 
 ![Image](https://github.com/user-attachments/assets/5cab2f88-2b0d-4fd4-a73b-154fdde2641d)
 
-## ✅ Classification Report
+### ✅ Classification Report
 
 ![Image](https://github.com/user-attachments/assets/935445b4-498b-47e8-b771-379f4353ffac)
 
-## ✅ Confusion Matrix
+### ✅ Confusion Matrix
 
 ![Image](https://github.com/user-attachments/assets/b259f61f-efa5-4d75-b9f9-4ca65233b69b)
 
 ---
 
-# License
+## License
 This project is open-source and free to use for educational and learning purposes.
