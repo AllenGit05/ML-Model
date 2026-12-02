@@ -11,7 +11,6 @@
 **MENTOR**: NEELA SANTOSH
 
 ---
-# DESCRIPTION OF TASK LIKE HOW YOU PERFORMED AND WHAT YOU HAVE DONE AND PASTE PICTURES OF OUTPUT
 
 ## Overview
 This project demonstrates how to implement a **Machine Learning classification model** using Python and Scikit-learn to **detect spam emails**. The objective was to preprocess a labeled dataset of SMS messages and train a predictive model capable of classifying messages as either **spam** or **ham (not spam)**. The final model was evaluated for accuracy, precision, recall, and F1-score using standard performance metrics. This task highlights core ML concepts including data cleaning, vectorization, model training, and evaluation.
